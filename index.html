@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SecureSight • Network Security Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <div class="header">
+    <h1>Identifying forgotten systems</h1>
+    <p class="subtitle">
+      Passive Network Traffic Analysis • Agentless Detection
+      <br>
+      Last Scan: <span id="scanTime">--</span>
+    </p>
+  </div>
+
+  <!-- ===== Summary Cards ===== -->
+  <div id="summary">
+    <div class="card" id="totalDevices">Total Devices: 0</div>
+    <div class="card" id="highRisk">High Risk: 0</div>
+    <div class="card" id="blocked">Blocked: 0</div>
+  </div>
+
+  <!-- ===== Controls ===== -->
+  <div class="controls">
+    <button onclick="showAll()">All Devices</button>
+    <button onclick="showHigh()">High Risk</button>
+    <button onclick="showLow()">Low / Medium Risk</button>
+  </div>
+
+  <!-- ===== Table ===== -->
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>IP Address</th>
+          <th>Device Type</th>
+          <th>OS Guess</th>
+          <th>Risk Level</th>
+          <th>Open Ports</th>
+          <th>Attack Surface</th>
+          <th>Recommendation</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <div class="footer">
+    <p>SecureSight • Network Attack Surface Intelligence</p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

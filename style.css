@@ -1,0 +1,71 @@
+/* ===== Page Base ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+p {
+  text-align: center;
+  color: #555;
+}
+
+/* ===== Summary Cards ===== */
+#summary {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Card accent colors */
+.card:nth-child(1) { border-left: 5px solid #2563eb; } /* Total */
+.card:nth-child(2) { border-left: 5px solid #dc2626; } /* High Risk */
+.card:nth-child(3) { border-left: 5px solid #16a34a; } /* Blocked */
+
+/* ===== Table Styling ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background-color: #1f2937;
+  color: white;
+}
+
+/* Zebra rows */
+tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* ===== Risk Coloring ===== */
+.high {
+  background-color: #ffd6d6 !important; /* HIGH risk */
+}
+
+.low {
+  background-color: #d6ffd6 !important; /* LOW risk */
+}
